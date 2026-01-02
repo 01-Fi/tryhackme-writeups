@@ -1,10 +1,2 @@
-This repository contains my learning notes and summaries
-from TryHackMe rooms.
-
-Purpose:
-- Track my cybersecurity learning
-- Reinforce concepts
-- Build a public learning portfolio
-
-All content follows TryHackMe rules and does not include
-flags, IPs, or sensitive information.
+#Cyber Security Learning Journey 🚀
+https://tryhackme.com/room/offensivesecurityintrokK?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&sharerId=694c050251c67c231af21ebd
